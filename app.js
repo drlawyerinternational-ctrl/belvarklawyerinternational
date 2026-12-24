@@ -1,6 +1,6 @@
 // Edite estos datos cuando el cliente entregue su información.
 // Escriba aquí el número de WhatsApp de BELVARK Abogados: indicativo + número, solo dígitos (ej. 573001234567).
-const config = { whatsapp: '13126672928' };
+const config = { whatsapp: '13127661478' };
 
 // Mensajes predeterminados: [español, inglés]
 const mensajes = {
